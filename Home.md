@@ -2,3 +2,11 @@
 
 Добро пожаловать на страницу Bootcamp Wiki. Тут вы найдете всю необходимую информацию по проекту `Bootcamp` и много дополнительной полезной информации.
 
+## Меню
+
+* [Home](https://github.com/howtohireme/wiki/wiki)
+* [About](https://github.com/howtohireme/wiki/wiki/About)
+* [Onboarding](https://github.com/howtohireme/wiki/wiki/Onboarding)
+* [Terms and Rules](https://github.com/howtohireme/wiki/wiki/Terms-and-Rules)
+* [First Steps](https://github.com/howtohireme/wiki/wiki/First-Steps)
+
