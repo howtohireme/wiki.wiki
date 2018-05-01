@@ -1,5 +1,5 @@
 ## Developers
-- [Git]()
+- [Git](https://github.com/howtohireme/wiki/wiki/Git) - Работа с гитом и полезные комманды.
 
 ## Designers
 Пока нет страниц
