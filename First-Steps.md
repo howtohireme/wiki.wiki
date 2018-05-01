@@ -23,7 +23,7 @@ _**Для дизайнеров, UI / UX стажеров необходимо з
 	![Email](https://api.monosnap.com/rpc/file/download?id=ISWWozjdWQTbDIw6E5R1ZulOIfF4lA)
 #### Публичный email в Github профиле
 
-В профиле Github Вам необходимо сделать свой email публичный. Это связано с рядом причин, среди которых требования от Bootcamp. Сперва надо указать свою почту, и открыть ее в настройках, как показано ниже.
+В профиле Github Вам необходимо сделать свой email публичным. Прозрачность - один из основных принципов Bootcamp.
 
 ![SetEmail](https://api.monosnap.com/rpc/file/download?id=FRxCo53rh0MsGTXNdEaNFt768y8vPL)
 ![SetPublic](https://api.monosnap.com/rpc/file/download?id=C4tQ80nEbXy2rEi4hdAzltSsCNLeRd)
