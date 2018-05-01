@@ -7,5 +7,6 @@
 * [Workflow](https://github.com/howtohireme/wiki/wiki/Workflow)
 * Knowledge base
   - [Developers]()
+    - [Git]()
   - [Designers]()
   - [Project Managers]()
