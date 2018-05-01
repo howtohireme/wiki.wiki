@@ -10,4 +10,4 @@
 * [First Steps](https://github.com/howtohireme/wiki/wiki/First-Steps)
 * [Projects](https://github.com/howtohireme/wiki/wiki/Projects)
 * [Workflow](https://github.com/howtohireme/wiki/wiki/Workflow)
-* [Knowledge Base](https://github.com/howtohireme/wiki/Knowledge-Base)
+* [Knowledge Base](https://github.com/howtohireme/wiki/wiki/Knowledge-base)
