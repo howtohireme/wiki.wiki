@@ -21,6 +21,12 @@ _**Для дизайнеров, UI / UX стажеров необходимо з
 	![Profile](https://api.monosnap.com/rpc/file/download?id=RH6S4UPq2doHCPKI5kOPH83cvvgq9l)
 * Проверить привязку email к гитхабу
 	![Email](https://api.monosnap.com/rpc/file/download?id=ISWWozjdWQTbDIw6E5R1ZulOIfF4lA)
+#### Публичный email в Github профиле
+
+В профиле Github Вам необходимо сделать свой email публичный. Это связано с рядом причин, среди которых требования от Bootcamp. Сперва надо указать свою почту, и открыть ее в настройках, как показано ниже.
+
+![SetEmail](https://api.monosnap.com/rpc/file/download?id=FRxCo53rh0MsGTXNdEaNFt768y8vPL)
+![SetPublic](https://api.monosnap.com/rpc/file/download?id=C4tQ80nEbXy2rEi4hdAzltSsCNLeRd)
 
 #### Старт проекта
 
