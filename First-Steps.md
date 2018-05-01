@@ -6,8 +6,9 @@ _**Для дизайнеров, UI / UX стажеров необходимо з
 
 ### Основное
 
-* Добавление в Slack
-* Добавление в ZenHub
+* Добавление в [Github](https://github.com/howtohireme)
+* Добавление в [Slack](https://howtohireme.slack.com/)
+* Добавление в [ZenHub](https://www.zenhub.com/)
 * Установить реальное имя в Slack и GitHub
 * Заполнить Github, как показанно ниже
 
