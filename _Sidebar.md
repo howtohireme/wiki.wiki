@@ -5,3 +5,7 @@
 * [First Steps](https://github.com/howtohireme/wiki/wiki/First-Steps)
 * [Projects](https://github.com/howtohireme/wiki/wiki/Projects)
 * [Workflow](https://github.com/howtohireme/wiki/wiki/Workflow)
+* [Knowledge base]()
+  - [Developers]()
+  - [Designers]()
+  - [Project Managers]()
