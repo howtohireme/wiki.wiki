@@ -7,4 +7,4 @@
 ## Project Managers
 Пока нет страниц
 
-## Servicec by Projects
+## Services by Projects
