@@ -11,3 +11,4 @@
 * [Projects](https://github.com/howtohireme/wiki/wiki/Projects)
 * [Workflow](https://github.com/howtohireme/wiki/wiki/Workflow)
 * [Knowledge Base](https://github.com/howtohireme/wiki/wiki/Knowledge-Base)
+* [Playbook](https://github.com/howtohireme/wiki/wiki/playbook)
