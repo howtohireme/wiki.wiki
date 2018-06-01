@@ -8,4 +8,4 @@
 Пока нет страниц
 
 ## Services by Projects
-TODO
+Пока нет страниц
